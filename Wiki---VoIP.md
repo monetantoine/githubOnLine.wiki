@@ -2,11 +2,11 @@
 
 ##1)Tout d’abord notre container :
 
-                      - docker run --name=Voip				      //nom du container
-                      - --volume=/home/github/Voip:/etc/asterisk              //volume partager
-                      - --publish=5060:5060/udp                               // port sip
-                      - -ti                                                   // pour un accès direct
-                       Ubuntu                                                 //Notre image de base
+      - docker run --name=Voip				      //nom du container
+      - --volume=/home/github/Voip:/etc/asterisk              //volume partager
+      - --publish=5060:5060/udp                               // port sip
+      - -ti                                                   // pour un accès direct
+       Ubuntu                                                 //Notre image de base
 
 ##2)Installation:
 
