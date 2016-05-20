@@ -10,9 +10,10 @@
 
 ##2)Installation:
 
-Ici on va installer Asterisk en compilant ses sources pour avoir à disposition la dernière version :
-#apt-get update && apt-get upgrade
-#apt-get install build-essential libxml2-dev libncurses5-dev linux-headers-`uname -r` libsqlite3-dev libssl-dev
+###Ici on va installer Asterisk en compilant ses sources pour avoir à disposition la dernière version :
+
+      - apt-get update && apt-get upgrade
+      - apt-get install build-essential libxml2-dev libncurses5-dev linux-headers-`uname -r` libsqlite3-dev libssl-dev
 
 ###Création du fichier contenant nos ressources :
 
