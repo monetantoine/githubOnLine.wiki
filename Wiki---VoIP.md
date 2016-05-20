@@ -1,4 +1,4 @@
-#Ici nous allons détaillés  comment nous avons mis en œuvre le système de téléphonie IP dans notre réseau.
+#Système de téléphonie IP dans notre réseau.
 
 ##1)Tout d’abord notre container :
 
